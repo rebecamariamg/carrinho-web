@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Carrinho de Compras</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="login-section">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Usuário"><br><br>
+    <input type="password" id="password" placeholder="Senha"><br><br>
+    <button onclick="login()">Entrar</button>
+    <p id="login-feedback"></p>
+  </div>
+
+  <div id="cart-section" style="display:none;">
+    <h2>Carrinho de Compras</h2>
+    
+    <input type="text" id="search" placeholder="Buscar produto">
+    <button onclick="buscarProduto()">Buscar</button>
+    <p id="search-result"></p>
+
+    <h3>Itens no carrinho:</h3>
+    <ul id="cart-list"></ul>
+    <p id="cart-total"></p>
+
+    <button onclick="finalizarCompra()">Finalizar Compra</button>
+    <p id="order-summary"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
